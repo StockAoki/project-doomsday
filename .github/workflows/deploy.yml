@@ -1,0 +1,60 @@
+# Publica PROJECT DOOMSDAY en GitHub Pages.
+#
+# Requisito: en el repositorio, Settings → Pages → Source = "GitHub Actions".
+# URL resultante: https://<usuario>.github.io/<repositorio>/ (el build usa
+# rutas relativas, `base: './'`, así que funciona con cualquier nombre de
+# repositorio sin tocar la configuración).
+#
+# Publica la presentación COMPLETA (`npm run build`), con todos los recursos
+# de public/assets (≈152 MB; el mayor archivo pesa 14 MB, por debajo del
+# límite de 100 MB de GitHub). Ver docs/despliegue.md.
+#
+# Se ejecuta en cada push a main y a mano (Actions → "Deploy to GitHub Pages"
+# → Run workflow).
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+      - run: npm run lint
+      # tsc -b + vite build: incluye public/assets y su manifiesto
+      - run: npm run build
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

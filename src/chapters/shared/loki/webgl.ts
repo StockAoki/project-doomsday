@@ -1,0 +1,12 @@
+/** ¿Puede este equipo crear un contexto WebGL? (para elegir la alternativa 2D). */
+let cached: boolean | null = null
+export function webglAvailable(): boolean {
+  if (cached !== null) return cached
+  try {
+    const c = document.createElement('canvas')
+    cached = !!(c.getContext('webgl2') || c.getContext('webgl'))
+  } catch {
+    cached = false
+  }
+  return cached
+}

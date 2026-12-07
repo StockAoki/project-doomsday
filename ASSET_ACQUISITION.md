@@ -1,0 +1,764 @@
+# Lista de adquisición · núcleo prioritario
+
+> **Archivo generado** por `npm run assets:report` desde [src/data/assetLibrary.ts](src/data/assetLibrary.ts). Las casillas reflejan los archivos que **existen físicamente** en `public/assets/shared/`: se marcan solas al volver a ejecutar el comando. Para cambiar la lista, edita el campo `batch` del catálogo.
+
+Solo el núcleo que de verdad vamos a conseguir: **178 recursos** (172 incorporados). El resto del catálogo es opcional y ya tiene respaldo. No hay enlaces de descarga: los términos de búsqueda son orientativos y cada imagen debe ser material oficial o con permiso. Los **actores son una referencia para buscar**: hay que verificarlos.
+
+Preparación: retratos 3:4 con el rostro en el tercio superior y centrado (JPG calidad ~80 o WebP); fondos y fotogramas 1920×1080; MP4 H.264 ≤1080p recortado a la escena; música MP3 192–256 kbps. Al terminar cada lote: `npm run assets:report`, revisar las escenas afectadas y comprobar que nada se subirá a GitHub (`git status`).
+
+## LOTE 01 — Los ocho retratos originales del capítulo 01 (8)
+
+Eran los únicos marcadores visibles de toda la presentación.
+
+- [x] **Clint Barton / Hawkeye** · MCU · Tierra-616 · _Jeremy Renner_
+  - Archivo: `clint-barton.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c01, c02, c04, c05, c06, c07, c12 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Jeremy Renner Clint Barton Tierra-616» · «Clint Barton official still»
+- [x] **Bruce Banner / Hulk** · MCU · Saga del Infinito (Hulk clásico) · _Mark Ruffalo_
+  - Archivo: `hulk.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c01, c02, c04, c05, c06 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Mark Ruffalo Bruce Banner Saga del Infinito (Hulk clásico)» · «Bruce Banner official still»
+- [x] **Natasha Romanoff / Black Widow** · MCU · Tierra-616 · _Scarlett Johansson_
+  - Archivo: `natasha-romanoff.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c01, c02, c04, c05, c06, c07, c12 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Scarlett Johansson Natasha Romanoff Tierra-616» · «Natasha Romanoff official still»
+- [x] **Nick Fury** · MCU · Tierra-616 · _Samuel L. Jackson_
+  - Archivo: `nick-fury.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c01, c05, c06 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Samuel L. Jackson Nick Fury Tierra-616» · «Nick Fury official still»
+- [x] **Peggy Carter** · MCU · años 40 (Tierra-616) · _Hayley Atwell_
+  - Archivo: `peggy-carter.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c01, c17, c18, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Hayley Atwell Peggy Carter años 40 (Tierra-616)» · «Peggy Carter official still»
+- [x] **Steve Rogers / Capitán América** · MCU · Tierra-616 (uniforme clásico, 2011–2019) · _Chris Evans_
+  - Archivo: `steve-rogers.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c01, c02, c04, c07, c12, c18, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Chris Evans Steve Rogers Tierra-616 (uniforme clásico, 2011–2019)» · «Steve Rogers official still»
+- [x] **Thor** · Clásica · Saga del Infinito temprana (The Avengers, 2012) · _Chris Hemsworth_
+  - Archivo: `thor.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c01, c02, c04 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Chris Hemsworth Thor Clásica · Saga del Infinito temprana (The Avengers, 2012)» · «Thor official still»
+- [x] **Tony Stark / Iron Man** · MCU · Saga del Infinito (Tierra-616) · _Robert Downey Jr._
+  - Archivo: `tony-stark.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c01, c02, c04, c05, c06, c07, c12 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Robert Downey Jr. Tony Stark Saga del Infinito (Tierra-616)» · «Tony Stark official still»
+
+## LOTE 02 — Personajes de Doomsday (36)
+
+Confirmados por material oficial (rosterData.ts de c20), más Steve y Peggy, Thor en Love and Thunder y la foto del anuncio de Robert Downey Jr.
+
+- [x] **Alexei Shostakov / Red Guardian** · MCU · Tierra-616 · _David Harbour_
+  - Archivo: `alexei-shostakov.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c07, c13, c14, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «David Harbour Alexei Shostakov Tierra-616» · «Alexei Shostakov official still»
+- [x] **Attuma** · MCU · Talokan · _Alex Livinalli_
+  - Archivo: `attuma.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c13, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Alex Livinalli Attuma Talokan» · «Attuma official still»
+- [x] **Ben Grimm / La Cosa** · Tierra-828 (First Steps) · _Ebon Moss-Bachrach_
+  - Archivo: `ben-grimm--828.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c16, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Ebon Moss-Bachrach Ben Grimm Tierra-828 (First Steps)» · «Ben Grimm official still»
+- [x] **Bob Reynolds / Sentry** · MCU · Thunderbolts* · _Lewis Pullman_
+  - Archivo: `bob-reynolds.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c14, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Lewis Pullman Bob Reynolds Thunderbolts*» · «Bob Reynolds official still»
+- [x] **Bruce Banner (Profesor Hulk)** · MCU · después de Endgame · _Mark Ruffalo_
+  - Archivo: `bruce-banner.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c07, c12, c18, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Mark Ruffalo Bruce Banner (Profesor Hulk) después de Endgame» · «Bruce Banner (Profesor Hulk) official still»
+- [x] **Bucky Barnes** · MCU · actual (Nuevos Avengers) · _Sebastian Stan_
+  - Archivo: `bucky-barnes.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c04, c05, c06, c07, c12, c13, c14, c18, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Sebastian Stan Bucky Barnes actual (Nuevos Avengers)» · «Bucky Barnes official still»
+- [x] **Casey** · MCU · TVA · _Eugene Cordero_
+  - Archivo: `casey.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c08, c10, c18, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Eugene Cordero Casey TVA» · «Casey official still»
+- [x] **Cassie Lang** · MCU · Quantumania · _Kathryn Newton_
+  - Archivo: `cassie-lang.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c12, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Kathryn Newton Cassie Lang Quantumania» · «Cassie Lang official still»
+- [x] **Charles Xavier / Profesor X** · Películas de X-Men (Fox) · _Patrick Stewart_
+  - Archivo: `charles-xavier--x-men.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c15, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Patrick Stewart Charles Xavier Películas de X-Men (Fox)» · «Charles Xavier official still»
+- [x] **Victor von Doom / Doctor Doom** · Personaje · MCU (First Steps → Doomsday, material oficial con máscara) · _Robert Downey Jr._
+  - Archivo: `doctor-doom--mcu.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c16, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Robert Downey Jr. Victor von Doom Personaje · MCU (First Steps → Doomsday, material oficial con máscara)» · «Victor von Doom official still»
+- [x] **Erik Lehnsherr / Magneto** · Películas de X-Men (Fox) · _Ian McKellen_
+  - Archivo: `erik-lehnsherr.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c15, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Ian McKellen Erik Lehnsherr Películas de X-Men (Fox)» · «Erik Lehnsherr official still»
+- [x] **Ava Starr / Ghost** · MCU · Tierra-616 · _Hannah John-Kamen_
+  - Archivo: `ghost.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c13, c14, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Hannah John-Kamen Ava Starr Tierra-616» · «Ava Starr official still»
+- [x] **Hank McCoy / Bestia** · Películas de X-Men · The Marvels · _Kelsey Grammer_
+  - Archivo: `hank-mccoy.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c15, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Kelsey Grammer Hank McCoy Películas de X-Men · The Marvels» · «Hank McCoy official still»
+- [x] **Joaquin Torres / Falcon** · MCU · Brave New World · _Danny Ramirez_
+  - Archivo: `joaquin-torres.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c12, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Danny Ramirez Joaquin Torres Brave New World» · «Joaquin Torres official still»
+- [x] **John Walker / U.S. Agent** · MCU · Tierra-616 · _Wyatt Russell_
+  - Archivo: `john-walker.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c07, c13, c14, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Wyatt Russell John Walker Tierra-616» · «John Walker official still»
+- [x] **Johnny Storm / Antorcha Humana** · Tierra-828 (First Steps) · _Joseph Quinn_
+  - Archivo: `johnny-storm--828.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c16, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Joseph Quinn Johnny Storm Tierra-828 (First Steps)» · «Johnny Storm official still»
+- [x] **Kurt Wagner / Nightcrawler** · Películas de X-Men (Fox) · _Alan Cumming_
+  - Archivo: `kurt-wagner.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c15, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Alan Cumming Kurt Wagner Películas de X-Men (Fox)» · «Kurt Wagner official still»
+- [x] **Loki (variante de 2012)** · MCU · Loki T1–T2 (TVA → final del tiempo) · _Tom Hiddleston_
+  - Archivo: `loki--variante-2012.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c08, c10, c18, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Tom Hiddleston Loki (variante de 2012) Loki T1–T2 (TVA → final del tiempo)» · «Loki (variante de 2012) official still»
+- [x] **M'Baku** · MCU · Wakanda Forever · _Winston Duke_
+  - Archivo: `mbaku.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c13, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Winston Duke M'Baku Wakanda Forever» · «M'Baku official still»
+- [x] **Mobius** · MCU · TVA · _Owen Wilson_
+  - Archivo: `mobius.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c08, c10, c18, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Owen Wilson Mobius TVA» · «Mobius official still»
+- [x] **Namor** · MCU · Talokan (Tierra-616) · _Tenoch Huerta Mejía_
+  - Archivo: `namor.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c13, c15, c19, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Tenoch Huerta Mejía Namor Talokan (Tierra-616)» · «Namor official still»
+- [x] **Namora** · MCU · Talokan · _Mabel Cadena_
+  - Archivo: `namora.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c13, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Mabel Cadena Namora Talokan» · «Namora official still»
+- [x] **Ouroboros (OB)** · MCU · TVA · _Ke Huy Quan_
+  - Archivo: `ouroboros.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c10, c18, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Ke Huy Quan Ouroboros (OB) TVA» · «Ouroboros (OB) official still»
+- [x] **Raven Darkhölme / Mystique** · Películas de X-Men (Fox) · _Rebecca Romijn_
+  - Archivo: `raven-darkholme.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c15, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Rebecca Romijn Raven Darkhölme Películas de X-Men (Fox)» · «Raven Darkhölme official still»
+- [x] **Reed Richards / Mister Fantástico** · Tierra-828 (First Steps) · _Pedro Pascal_
+  - Archivo: `reed-richards--828.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c16, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Pedro Pascal Reed Richards Tierra-828 (First Steps)» · «Reed Richards official still»
+- [x] **Remy LeBeau / Gambito** · El Vacío (Deadpool & Wolverine) · _Channing Tatum_
+  - Archivo: `remy-lebeau.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c11, c15, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Channing Tatum Remy LeBeau El Vacío (Deadpool & Wolverine)» · «Remy LeBeau official still»
+- [x] **Robert Downey Jr.** · Actor durante el anuncio (SDCC 2024) · no es un fotograma del personaje · _Robert Downey Jr._
+  - Archivo: `robert-downey-jr--doom-anuncio.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c17 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Robert Downey Jr. Robert Downey Jr. Actor durante el anuncio (SDCC 2024) · no es un fotograma del personaje» · «Robert Downey Jr. official still»
+- [x] **Sam Wilson / Capitán América** · MCU · desde Falcon and the Winter Soldier · _Anthony Mackie_
+  - Archivo: `sam-wilson.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c07, c12, c18, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Anthony Mackie Sam Wilson desde Falcon and the Winter Soldier» · «Sam Wilson official still»
+- [x] **Scott Lang / Ant-Man** · MCU · Tierra-616 · _Paul Rudd_
+  - Archivo: `scott-lang.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c04, c05, c06, c12, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Paul Rudd Scott Lang Tierra-616» · «Scott Lang official still»
+- [x] **Scott Summers / Cíclope** · Películas de X-Men (Fox) · _James Marsden_
+  - Archivo: `scott-summers.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c15, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «James Marsden Scott Summers Películas de X-Men (Fox)» · «Scott Summers official still»
+- [x] **Shang-Chi** · MCU · Tierra-616 · _Simu Liu_
+  - Archivo: `shang-chi.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c12, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Simu Liu Shang-Chi Tierra-616» · «Shang-Chi official still»
+- [x] **Shuri / Black Panther** · MCU · Wakanda Forever · _Letitia Wright_
+  - Archivo: `shuri.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c13, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Letitia Wright Shuri Wakanda Forever» · «Shuri official still»
+- [x] **Steve Rogers y Peggy Carter** · MCU · su «final feliz» (Endgame) · _Chris Evans · Hayley Atwell_
+  - Archivo: `steve-rogers--peggy-carter.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c18 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Chris Evans · Hayley Atwell Steve Rogers y Peggy Carter su «final feliz» (Endgame)» · «Steve Rogers y Peggy Carter official still»
+- [x] **Sue Storm / Mujer Invisible** · Tierra-828 (First Steps) · _Vanessa Kirby_
+  - Archivo: `sue-storm--828.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c16, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Vanessa Kirby Sue Storm Tierra-828 (First Steps)» · «Sue Storm official still»
+- [x] **Thor** · Love and Thunder (cuida de Love) · _Chris Hemsworth_
+  - Archivo: `thor--love-and-thunder.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c12, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Chris Hemsworth Thor Love and Thunder (cuida de Love)» · «Thor official still»
+- [x] **Yelena Belova** · MCU · Tierra-616 · _Florence Pugh_
+  - Archivo: `yelena-belova.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c07, c13, c14, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Florence Pugh Yelena Belova Tierra-616» · «Yelena Belova official still»
+
+## LOTE 03 — Variantes y personajes fundamentales del multiverso (33)
+
+Variantes que la narración compara (Peter ×3, Johnny ×2, Loki, Xavier, Logan, Strange, Reed…) y piezas clave del multiverso.
+
+- [x] **America Chavez** · MCU · Multiverse of Madness · _Xochitl Gomez_
+  - Archivo: `america-chavez.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c09 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Xochitl Gomez America Chavez Multiverse of Madness» · «America Chavez official still»
+- [x] **Aquel que Permanece** · MCU · Loki (Ciudadela) · _Jonathan Majors_
+  - Archivo: `aquel-que-permanece.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c08, c10, c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Jonathan Majors Aquel que Permanece Loki (Ciudadela)» · «Aquel que Permanece official still»
+- [x] **Bucky Barnes** · MCU · 1943 (se muestra en sepia) · _Sebastian Stan_
+  - Archivo: `bucky-barnes--1943.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c04 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Sebastian Stan Bucky Barnes 1943 (se muestra en sepia)» · «Bucky Barnes official still»
+- [x] **El Soldado del Invierno** · MCU · máscara y brazo metálico · _Sebastian Stan_
+  - Archivo: `bucky-barnes--soldado-invierno.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c04 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Sebastian Stan El Soldado del Invierno máscara y brazo metálico» · «El Soldado del Invierno official still»
+- [x] **Capitana Carter** · Tierra-838 (Illuminati) · _Hayley Atwell_
+  - Archivo: `captain-carter--838.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c09 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Hayley Atwell Capitana Carter Tierra-838 (Illuminati)» · «Capitana Carter official still»
+- [x] **Charles Xavier** · Tierra-838 (Illuminati) · _Patrick Stewart_
+  - Archivo: `charles-xavier--838.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c09 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Patrick Stewart Charles Xavier Tierra-838 (Illuminati)» · «Charles Xavier official still»
+- [x] **Doctor Doom** · Cómics · Secret Wars (arte autorizado)
+  - Archivo: `doctor-doom--comics.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c19 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Doctor Doom Marvel comics art» (arte autorizado)
+- [x] **Strange siniestro** · Variante (Multiverse of Madness) · _Benedict Cumberbatch_
+  - Archivo: `doctor-strange--siniestro.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c09 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Benedict Cumberbatch Strange siniestro Variante (Multiverse of Madness)» · «Strange siniestro official still»
+- [x] **Franklin Richards** · Tierra-828 (First Steps)
+  - Archivo: `franklin-richards--828.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c16, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Franklin Richards Tierra-828 (First Steps)» · «Franklin Richards official still»
+- [x] **God Emperor Doom** · Cómics · Secret Wars (arte autorizado)
+  - Archivo: `god-emperor-doom--comics.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c19 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «God Emperor Doom Marvel comics art» (arte autorizado)
+- [x] **Johnny Storm (el Vacío)** · Variante de Deadpool & Wolverine · _Chris Evans_
+  - Archivo: `johnny-storm--evans.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c11 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Chris Evans Johnny Storm (el Vacío) Variante de Deadpool & Wolverine» · «Johnny Storm (el Vacío) official still»
+- [x] **Kang el Conquistador** · MCU · Quantumania (variante) · _Jonathan Majors_
+  - Archivo: `kang.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Jonathan Majors Kang el Conquistador Quantumania (variante)» · «Kang el Conquistador official still»
+- [x] **Laura / X-23** · Deadpool & Wolverine · adulta, en el Vacío · _Dafne Keen_
+  - Archivo: `laura--deadpool-wolverine.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c11 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Dafne Keen Laura Deadpool & Wolverine · adulta, en el Vacío» · «Laura official still»
+- [x] **Laura / X-23** · Logan (2017) · niña, 2029 · _Dafne Keen_
+  - Archivo: `laura--logan.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c15 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Dafne Keen Laura Logan (2017) · niña, 2029» · «Laura official still»
+- [x] **Logan (2029)** · Logan (2017) · _Hugh Jackman_
+  - Archivo: `logan--2029.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c11 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Hugh Jackman Logan (2029) Logan (2017)» · «Logan (2029) official still»
+- [x] **Logan / Wolverine** · Trilogía de X-Men (Fox) · _Hugh Jackman_
+  - Archivo: `logan--x-men.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c15 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Hugh Jackman Logan Trilogía de X-Men (Fox)» · «Logan official still»
+- [x] **Loki (universo principal)** · MCU · muere en Infinity War · _Tom Hiddleston_
+  - Archivo: `loki--universo-principal.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c05, c06, c08 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Tom Hiddleston Loki (universo principal) muere en Infinity War» · «Loki (universo principal) official still»
+- [x] **Maria Rambeau / Binary** · Realidad alternativa (The Marvels) · _Lashana Lynch_
+  - Archivo: `maria-rambeau--binary.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c15 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Lashana Lynch Maria Rambeau Realidad alternativa (The Marvels)» · «Maria Rambeau official still»
+- [x] **Miss Minutes** · MCU · TVA (PNG con transparencia) · _Tara Strong (voz)_
+  - Archivo: `miss-minutes.png` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c08, c10 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Tara Strong (voz) Miss Minutes TVA (PNG con transparencia)» · «Miss Minutes official still»
+- [x] **Monica Rambeau** · MCU · WandaVision → The Marvels · _Teyonah Parris_
+  - Archivo: `monica-rambeau.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c07, c15, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Teyonah Parris Monica Rambeau WandaVision → The Marvels» · «Monica Rambeau official still»
+- [x] **Owen Reece / Molecule Man** · Cómics · Secret Wars (arte autorizado)
+  - Archivo: `owen-reece--comics.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c19 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Owen Reece / Molecule Man Marvel comics art» (arte autorizado)
+- [x] **Peter Parker (otra realidad)** · No Way Home · _Andrew Garfield_
+  - Archivo: `peter-parker--garfield.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c09 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Andrew Garfield Peter Parker (otra realidad) No Way Home» · «Peter Parker (otra realidad) official still»
+- [x] **Peter Parker / Spider-Man** · MCU · Tierra-616 · _Tom Holland_
+  - Archivo: `peter-parker--holland.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c04, c05, c06, c07, c09, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Tom Holland Peter Parker Tierra-616» · «Peter Parker official still»
+- [x] **Peter Parker (otra realidad)** · No Way Home · _Tobey Maguire_
+  - Archivo: `peter-parker--maguire.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c09 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Tobey Maguire Peter Parker (otra realidad) No Way Home» · «Peter Parker (otra realidad) official still»
+- [x] **Reed Richards** · Tierra-838 (Illuminati) · _John Krasinski_
+  - Archivo: `reed-richards--838.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c09 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «John Krasinski Reed Richards Tierra-838 (Illuminati)» · «Reed Richards official still»
+- [x] **Reed Richards** · Cómics · Secret Wars (arte autorizado)
+  - Archivo: `reed-richards--comics.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c19 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Reed Richards Marvel comics art» (arte autorizado)
+- [x] **Sam Wilson / Falcon** · MCU · Saga del Infinito · _Anthony Mackie_
+  - Archivo: `sam-wilson--falcon.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c04, c05, c06 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Anthony Mackie Sam Wilson Saga del Infinito» · «Sam Wilson official still»
+- [x] **Steve Rogers** · Infinity War (con barba) · _Chris Evans_
+  - Archivo: `steve-rogers--infinity-war.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c05, c06 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Chris Evans Steve Rogers Infinity War (con barba)» · «Steve Rogers official still»
+- [x] **Sylvie** · MCU · Loki · _Sophia Di Martino_
+  - Archivo: `sylvie.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c08, c10 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Sophia Di Martino Sylvie Loki» · «Sylvie official still»
+- [x] **Thor** · Infinity War · Endgame (Saga del Infinito final) · _Chris Hemsworth_
+  - Archivo: `thor--infinity-war.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c05, c06, c07 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Chris Hemsworth Thor Infinity War · Endgame (Saga del Infinito final)» · «Thor official still»
+- [x] **Wade Wilson / Deadpool** · Tierra-10005 · _Ryan Reynolds_
+  - Archivo: `wade-wilson.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c11 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Ryan Reynolds Wade Wilson Tierra-10005» · «Wade Wilson official still»
+- [x] **Wanda / Bruja Escarlata** · MCU · Multiverse of Madness · _Elizabeth Olsen_
+  - Archivo: `wanda-maximoff--bruja-escarlata.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c09 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Elizabeth Olsen Wanda Multiverse of Madness» · «Wanda official still»
+- [x] **Wolverine (traje amarillo)** · Variante (Deadpool & Wolverine) · _Hugh Jackman_
+  - Archivo: `wolverine--deadpool-wolverine.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c11, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Hugh Jackman Wolverine (traje amarillo) Variante (Deadpool & Wolverine)» · «Wolverine (traje amarillo) official still»
+
+## LOTE 04 — Personajes secundarios relevantes (32)
+
+Resto de retratos de prioridad alta y media.
+
+- [x] **Carol Danvers / Capitana Marvel** · MCU · Tierra-616 · _Brie Larson_
+  - Archivo: `carol-danvers.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c05, c06, c12, c15 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Brie Larson Carol Danvers Tierra-616» · «Carol Danvers official still»
+- [x] **Cassandra Nova** · El Vacío (Deadpool & Wolverine) · _Emma Corrin_
+  - Archivo: `cassandra-nova.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c11 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Emma Corrin Cassandra Nova El Vacío (Deadpool & Wolverine)» · «Cassandra Nova official still»
+- [x] **Clea** · MCU · Multiverse of Madness (poscréditos) · _Charlize Theron_
+  - Archivo: `clea.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c09 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Charlize Theron Clea Multiverse of Madness (poscréditos)» · «Clea official still»
+- [x] **Stephen Strange / Doctor Strange** · MCU · Tierra-616 · _Benedict Cumberbatch_
+  - Archivo: `doctor-strange.jpg` → `public/assets/shared/characters/` · 1200×1600 (3:4)
+  - Capítulos: c05, c06, c09, c12, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Benedict Cumberbatch Stephen Strange Tierra-616» · «Stephen Strange official still»
+- [x] **Drax** · MCU · Guardianes · _Dave Bautista_
+  - Archivo: `drax.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c03, c05, c06 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Dave Bautista Drax Guardianes» · «Drax official still»
+- [x] **Galactus** · Tierra-828 (First Steps) · _Ralph Ineson_
+  - Archivo: `galactus.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c16 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Ralph Ineson Galactus Tierra-828 (First Steps)» · «Galactus official still»
+- [x] **Gamora** · MCU · Guardianes / Infinity War · _Zoe Saldaña_
+  - Archivo: `gamora.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c03, c05, c06 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Zoe Saldaña Gamora Guardianes / Infinity War» · «Gamora official still»
+- [x] **Groot** · MCU · Guardianes · _Vin Diesel (voz)_
+  - Archivo: `groot.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c03, c05, c06 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Vin Diesel (voz) Groot Guardianes» · «Groot official still»
+- [x] **Hope van Dyne / Wasp** · MCU · Tierra-616 · _Evangeline Lilly_
+  - Archivo: `hope-van-dyne.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c05, c06, c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Evangeline Lilly Hope van Dyne Tierra-616» · «Hope van Dyne official still»
+- [x] **Cazadora B-15** · MCU · TVA · _Wunmi Mosaku_
+  - Archivo: `hunter-b15.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c08, c10, c11 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Wunmi Mosaku Cazadora B-15 TVA» · «Cazadora B-15 official still»
+- [x] **James Rhodes / War Machine** · MCU · Tierra-616 · _Don Cheadle_
+  - Archivo: `james-rhodes.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c04, c05, c06 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Don Cheadle James Rhodes Tierra-616» · «James Rhodes official still»
+- [x] **Jane Foster / Mighty Thor** · MCU · Love and Thunder · _Natalie Portman_
+  - Archivo: `jane-foster.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Natalie Portman Jane Foster Love and Thunder» · «Jane Foster official still»
+- [x] **Jean Grey** · Trilogía de X-Men (Fox) · _Famke Janssen_
+  - Archivo: `jean-grey.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c15 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Famke Janssen Jean Grey Trilogía de X-Men (Fox)» · «Jean Grey official still»
+- [x] **Jennifer Walters / She-Hulk** · MCU · She-Hulk · _Tatiana Maslany_
+  - Archivo: `jennifer-walters.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Tatiana Maslany Jennifer Walters She-Hulk» · «Jennifer Walters official still»
+- [x] **Kamala Khan / Ms. Marvel** · MCU · Ms. Marvel · The Marvels · _Iman Vellani_
+  - Archivo: `kamala-khan.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c15 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Iman Vellani Kamala Khan Ms. Marvel · The Marvels» · «Kamala Khan official still»
+- [x] **Okoye** · MCU · Wakanda Forever · _Danai Gurira_
+  - Archivo: `okoye.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c13 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Danai Gurira Okoye Wakanda Forever» · «Okoye official still»
+- [x] **Reina Ramonda** · MCU · Wakanda Forever · _Angela Bassett_
+  - Archivo: `ramonda.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c13 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Angela Bassett Reina Ramonda Wakanda Forever» · «Reina Ramonda official still»
+- [x] **Riri Williams** · MCU · Wakanda Forever · _Dominique Thorne_
+  - Archivo: `riri-williams.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c13 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Dominique Thorne Riri Williams Wakanda Forever» · «Riri Williams official still»
+- [x] **Rocket** · MCU · Guardianes · _Bradley Cooper (voz)_
+  - Archivo: `rocket.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c03, c05, c06, c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Bradley Cooper (voz) Rocket Guardianes» · «Rocket official still»
+- [x] **Shalla-Bal / Silver Surfer** · Tierra-828 (First Steps) · _Julia Garner_
+  - Archivo: `shalla-bal.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c16 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Julia Garner Shalla-Bal Tierra-828 (First Steps)» · «Shalla-Bal official still»
+- [x] **Peter Quill / Star-Lord** · MCU · Guardianes · _Chris Pratt_
+  - Archivo: `star-lord.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c03, c05, c06 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Chris Pratt Peter Quill Guardianes» · «Peter Quill official still»
+- [x] **Tormenta** · Trilogía de X-Men (Fox) · _Halle Berry_
+  - Archivo: `storm.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c15 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Halle Berry Tormenta Trilogía de X-Men (Fox)» · «Tormenta official still»
+- [x] **T'Challa / Black Panther** · MCU · Tierra-616 · _Chadwick Boseman_
+  - Archivo: `tchalla.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c04, c05, c06, c12, c13 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Chadwick Boseman T'Challa Tierra-616» · «T'Challa official still»
+- [x] **Thaddeus Ross / Red Hulk** · MCU · Brave New World · _Harrison Ford_
+  - Archivo: `thaddeus-ross.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Harrison Ford Thaddeus Ross Brave New World» · «Thaddeus Ross official still»
+- [x] **Thanos** · Avengers: Infinity War (2018) · _Josh Brolin_
+  - Archivo: `thanos.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c05 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Josh Brolin Thanos Avengers: Infinity War (2018)» · «Thanos official still»
+- [x] **Ultrón** · Avengers: La era de Ultrón (2015) · _James Spader_
+  - Archivo: `ultron.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c04 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «James Spader Ultrón Avengers: La era de Ultrón (2015)» · «Ultrón official still»
+- [x] **Toussaint (hijo de T'Challa)** · MCU · Wakanda Forever
+  - Archivo: `toussaint.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c13 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Toussaint (hijo de T'Challa) Wakanda Forever» · «Toussaint (hijo de T'Challa) official still»
+- [x] **Valentina Allegra de Fontaine** · MCU · Tierra-616 · _Julia Louis-Dreyfus_
+  - Archivo: `valentina.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c07, c13, c14 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Julia Louis-Dreyfus Valentina Allegra de Fontaine Tierra-616» · «Valentina Allegra de Fontaine official still»
+- [x] **Valkyrie** · MCU · Tierra-616 · _Tessa Thompson_
+  - Archivo: `valkyrie.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c05, c06, c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Tessa Thompson Valkyrie Tierra-616» · «Valkyrie official still»
+- [x] **Vision** · MCU · Tierra-616 · _Paul Bettany_
+  - Archivo: `vision.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c04, c05, c06, c07 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Paul Bettany Vision Tierra-616» · «Vision official still»
+- [x] **Wanda Maximoff** · MCU · hasta WandaVision · _Elizabeth Olsen_
+  - Archivo: `wanda-maximoff.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c04, c05, c06, c07 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Elizabeth Olsen Wanda Maximoff hasta WandaVision» · «Wanda Maximoff official still»
+- [x] **Wong** · MCU · Tierra-616 · _Benedict Wong_
+  - Archivo: `wong.jpg` → `public/assets/shared/characters/` · 900×1200 (3:4)
+  - Capítulos: c09, c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Benedict Wong Wong Tierra-616» · «Wong official still»
+
+## LOTE 05 — Escenarios y fotogramas (20)
+
+Fotogramas de revelaciones y escenarios principales (16:9).
+
+- [x] **Wakanda** · Ciudad de Wakanda (tonos violeta y dorado)
+  - Archivo: `wakanda.jpg` → `public/assets/shared/locations/` · 1920×1080 (16:9)
+  - Capítulos: c05, c06, c12, c13 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Wakanda Ciudad de Wakanda (tonos violeta y dorado)» · material oficial o autorizado
+- [x] **Vormir**
+  - Archivo: `vormir.jpg` → `public/assets/shared/locations/` · 1920×1080 (16:9)
+  - Capítulos: c03, c05, c06, c18 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Vormir» · material oficial o autorizado
+- [x] **Tierra-828 · ciudad retrofuturista** · The Fantastic Four: First Steps
+  - Archivo: `tierra-828.jpg` → `public/assets/shared/locations/` · 1920×1080 (16:9)
+  - Capítulos: c16 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Tierra-828 · ciudad retrofuturista The Fantastic Four: First Steps» · material oficial o autorizado
+- [x] **Edificio Baxter** · Tierra-828
+  - Archivo: `edificio-baxter.jpg` → `public/assets/shared/locations/` · 1920×1080 (16:10)
+  - Capítulos: c16 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Edificio Baxter Tierra-828» · material oficial o autorizado
+- [x] **Ta Lo** · Shang-Chi
+  - Archivo: `ta-lo.jpg` → `public/assets/shared/locations/` · 1920×1080 (16:9)
+  - Capítulos: c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Ta Lo Shang-Chi» · material oficial o autorizado
+- [x] **Búnker de Siberia** · Capitán América: Civil War
+  - Archivo: `siberia.jpg` → `public/assets/shared/locations/` · 1920×1080 (16:9)
+  - Capítulos: c04 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Búnker de Siberia Capitán América: Civil War» · material oficial o autorizado
+- [x] **Asgard / cosmos**
+  - Archivo: `asgard.jpg` → `public/assets/shared/locations/` · 1920×1080 (16:9)
+  - Capítulos: c01 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Asgard / cosmos» · material oficial o autorizado
+- [x] **Taller de Tony Stark**
+  - Archivo: `taller-stark.jpg` → `public/assets/shared/locations/` · 1920×1080 (16:9)
+  - Capítulos: c01 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Taller de Tony Stark» · material oficial o autorizado
+- [x] **Avance «Steve Rogers Will Return»** · Material promocional oficial (Marvel Entertainment)
+  - Archivo: `steve-rogers-will-return.jpg` → `public/assets/shared/stills/` · 1920×1080 (16:9)
+  - Capítulos: c18, c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Avance «Steve Rogers Will Return» Material promocional oficial (Marvel Entertainment)» · material oficial o autorizado
+- [x] **Anuncio de Robert Downey Jr. en la SDCC 2024** · Fotografía oficial del panel (27/07/2024)
+  - Archivo: `sdcc-2024-anuncio.jpg` → `public/assets/shared/stills/` · 1920×1080 (16:9)
+  - Capítulos: c17 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Anuncio de Robert Downey Jr. en la SDCC 2024 Fotografía oficial del panel (27/07/2024)» · material oficial o autorizado
+- [ ] **Adelanto de Encore · Loki en casa de Steve**
+  - Archivo: `encore-loki.jpg` → `public/assets/shared/stills/` · 1920×1080 (16:9)
+  - Capítulos: c18, c20 · Prioridad: Alta · Estado: **Condicional (solo si Marvel lo publica)**
+  - Buscar: «Adelanto de Encore · Loki en casa de Steve» · material oficial o autorizado
+- [ ] **Adelanto de Encore · la TVA**
+  - Archivo: `encore-tva.jpg` → `public/assets/shared/stills/` · 1920×1080 (16:9)
+  - Capítulos: c18, c20 · Prioridad: Alta · Estado: **Condicional (solo si Marvel lo publica)**
+  - Buscar: «Adelanto de Encore · la TVA» · material oficial o autorizado
+- [ ] **Adelanto de Encore · Doom y Bruce Banner**
+  - Archivo: `encore-doom-banner.jpg` → `public/assets/shared/stills/` · 1920×1080 (16:9)
+  - Capítulos: c18, c20 · Prioridad: Alta · Estado: **Condicional (solo si Marvel lo publica)**
+  - Buscar: «Adelanto de Encore · Doom y Bruce Banner» · material oficial o autorizado
+- [x] **Loki ante el Telar Temporal** · Loki T2 · final
+  - Archivo: `loki-proposito-glorioso.jpg` → `public/assets/shared/stills/` · 1920×1080 (16:9)
+  - Capítulos: c10 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Loki ante el Telar Temporal Loki T2 · final» · material oficial o autorizado
+- [x] **La tumba de Logan** · Logan (2017)
+  - Archivo: `logan-tumba.jpg` → `public/assets/shared/stills/` · 1920×1080 (16:9)
+  - Capítulos: c11 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «La tumba de Logan Logan (2017)» · material oficial o autorizado
+- [x] **Doom en la mitad de créditos de First Steps**
+  - Archivo: `first-steps-doom-mitad-creditos.jpg` → `public/assets/shared/stills/` · 1920×1080 (16:9)
+  - Capítulos: c16, c17 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Doom en la mitad de créditos de First Steps» · material oficial o autorizado
+- [x] **Endgame · el baile final**
+  - Archivo: `endgame-baile.jpg` → `public/assets/shared/stills/` · 1920×1080 (16:9)
+  - Capítulos: c18 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Endgame · el baile final» · material oficial o autorizado
+- [x] **Endgame · Steve en el banco junto al lago**
+  - Archivo: `endgame-banco.jpg` → `public/assets/shared/stills/` · 1920×1080 (16:9)
+  - Capítulos: c18 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Endgame · Steve en el banco junto al lago» · material oficial o autorizado
+- [x] **Endgame · la plataforma cuántica**
+  - Archivo: `endgame-plataforma.jpg` → `public/assets/shared/stills/` · 1920×1080 (16:9)
+  - Capítulos: c18 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Endgame · la plataforma cuántica» · material oficial o autorizado
+- [x] **Wakanda Forever · el funeral**
+  - Archivo: `wakanda-forever-funeral.jpg` → `public/assets/shared/stills/` · 1920×1080 (16:9)
+  - Capítulos: c13 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Wakanda Forever · el funeral» · material oficial o autorizado
+
+## LOTE 06 — Pósteres y cómics (17)
+
+Pósteres oficiales y portadas de cómics (solo copias autorizadas).
+
+- [x] **Avengers: Doomsday · póster final (máscara de Doom)** · Póster oficial del 23/11/2026
+  - Archivo: `avengers-doomsday-final.jpg` → `public/assets/shared/posters/` · 1000×1500 (2:3)
+  - Capítulos: c20 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Avengers: Doomsday · póster final (máscara de Doom) Póster oficial del 23/11/2026» · material oficial o autorizado
+- [x] **Deadpool (2016)**
+  - Archivo: `deadpool.jpg` → `public/assets/shared/posters/` · 1000×1500 (2:3)
+  - Capítulos: c11 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Deadpool (2016)» · material oficial o autorizado
+- [x] **Deadpool 2 (2018)**
+  - Archivo: `deadpool-2.jpg` → `public/assets/shared/posters/` · 1000×1500 (2:3)
+  - Capítulos: c11 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Deadpool 2 (2018)» · material oficial o autorizado
+- [x] **Logan (2017)**
+  - Archivo: `logan.jpg` → `public/assets/shared/posters/` · 1000×1500 (2:3)
+  - Capítulos: c11 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Logan (2017)» · material oficial o autorizado
+- [x] **Deadpool & Wolverine (2024)**
+  - Archivo: `deadpool-wolverine.jpg` → `public/assets/shared/posters/` · 1000×1500 (2:3)
+  - Capítulos: c11 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Deadpool & Wolverine (2024)» · material oficial o autorizado
+- [x] **Shang-Chi y la leyenda de los diez anillos (2021)**
+  - Archivo: `shang-chi--poster.jpg` → `public/assets/shared/posters/` · 1000×1500 (2:3)
+  - Capítulos: c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Shang-Chi y la leyenda de los diez anillos (2021)» · material oficial o autorizado
+- [x] **Thor: Love and Thunder (2022)**
+  - Archivo: `thor-love-and-thunder.jpg` → `public/assets/shared/posters/` · 1000×1500 (2:3)
+  - Capítulos: c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Thor: Love and Thunder (2022)» · material oficial o autorizado
+- [x] **Guardianes de la Galaxia Vol. 3 (2023)**
+  - Archivo: `guardianes-vol-3.jpg` → `public/assets/shared/posters/` · 1000×1500 (2:3)
+  - Capítulos: c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Guardianes de la Galaxia Vol. 3 (2023)» · material oficial o autorizado
+- [x] **Ant-Man and the Wasp: Quantumania (2023)**
+  - Archivo: `quantumania.jpg` → `public/assets/shared/posters/` · 1000×1500 (2:3)
+  - Capítulos: c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Ant-Man and the Wasp: Quantumania (2023)» · material oficial o autorizado
+- [x] **She-Hulk: Attorney at Law (2022)**
+  - Archivo: `she-hulk.jpg` → `public/assets/shared/posters/` · 1000×1500 (2:3)
+  - Capítulos: c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «She-Hulk: Attorney at Law (2022)» · material oficial o autorizado
+- [x] **Captain America: Brave New World (2025)**
+  - Archivo: `brave-new-world.jpg` → `public/assets/shared/posters/` · 1000×1500 (2:3)
+  - Capítulos: c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Captain America: Brave New World (2025)» · material oficial o autorizado
+- [x] **X-Men (2000)**
+  - Archivo: `x-men-2000.jpg` → `public/assets/shared/posters/` · 1000×1500 (2:3)
+  - Capítulos: c15 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «X-Men (2000)» · material oficial o autorizado
+- [x] **X2 (2003)**
+  - Archivo: `x2-2003.jpg` → `public/assets/shared/posters/` · 1000×1500 (2:3)
+  - Capítulos: c15 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «X2 (2003)» · material oficial o autorizado
+- [x] **X-Men: The Last Stand (2006)**
+  - Archivo: `x-men-the-last-stand-2006.jpg` → `public/assets/shared/posters/` · 1000×1500 (2:3)
+  - Capítulos: c15 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «X-Men: The Last Stand (2006)» · material oficial o autorizado
+- [x] **Avengers: Endgame – Encore**
+  - Archivo: `avengers-endgame-encore.jpg` → `public/assets/shared/posters/` · 1000×1500 (2:3)
+  - Capítulos: c18 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Avengers: Endgame – Encore» · material oficial o autorizado
+- [x] **Fantastic Four #5 (1962) · debut de Doctor Doom**
+  - Archivo: `fantastic-four-5-1962.jpg` → `public/assets/shared/comics/` · 1200×1600 (portada completa) (3:4)
+  - Capítulos: c17 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Fantastic Four #5 (1962) · debut de Doctor Doom» · material oficial o autorizado
+- [x] **Marvel Super Heroes Secret Wars #1 (1984)**
+  - Archivo: `secret-wars-1984-1.jpg` → `public/assets/shared/comics/` · 1200×1600 (portada completa) (3:4)
+  - Capítulos: c19 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Marvel Super Heroes Secret Wars #1 (1984)» · material oficial o autorizado
+
+## LOTE 07 — Videos y avances (16)
+
+Escenas en copia local autorizada. Los avances con YouTube verificado no necesitan archivo (solo para presentar sin conexión). No usar filtraciones.
+
+- [x] **Endgame · «Avengers… assemble»**
+  - Archivo: `avengers-assemble.mp4` → `public/assets/shared/videos/clips/` · MP4 H.264 ≤1080p, recortado a la escena (16:9)
+  - Capítulos: c06 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Endgame · «Avengers… assemble»» · material oficial o autorizado
+- [x] **Loki T2 · propósito glorioso**
+  - Archivo: `loki-proposito-glorioso--escena.mp4` → `public/assets/shared/videos/clips/` · MP4 H.264 ≤1080p, recortado a la escena (16:9)
+  - Capítulos: c10 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Loki T2 · propósito glorioso» · material oficial o autorizado
+- [x] **Deadpool & Wolverine · el traje amarillo**
+  - Archivo: `deadpool-wolverine-traje-amarillo.mp4` → `public/assets/shared/videos/clips/` · MP4 H.264 ≤1080p, recortado a la escena (16:9)
+  - Capítulos: c11 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Deadpool & Wolverine · el traje amarillo» · material oficial o autorizado
+- [x] **Thunderbolts* · la nave extradimensional (poscréditos)**
+  - Archivo: `thunderbolts-nave-extradimensional.mp4` → `public/assets/shared/videos/clips/` · MP4 H.264 ≤1080p, recortado a la escena (16:9)
+  - Capítulos: c14 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Thunderbolts* · la nave extradimensional (poscréditos)» · material oficial o autorizado
+- [x] **The Marvels · Bestia (mitad de créditos)**
+  - Archivo: `the-marvels-mitad-creditos.mp4` → `public/assets/shared/videos/clips/` · MP4 H.264 ≤1080p, recortado a la escena (16:9)
+  - Capítulos: c15 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «The Marvels · Bestia (mitad de créditos)» · material oficial o autorizado
+- [x] **First Steps · Doom (mitad de créditos)**
+  - Archivo: `first-steps-mitad-creditos.mp4` → `public/assets/shared/videos/clips/` · MP4 H.264 ≤1080p, recortado a la escena (16:9)
+  - Capítulos: c16, c17 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «First Steps · Doom (mitad de créditos)» · material oficial o autorizado
+- [x] **Anuncio de Robert Downey Jr. (SDCC 2024)**
+  - Archivo: `sdcc-2024-anuncio--video.mp4` → `public/assets/shared/videos/clips/` · MP4 H.264 ≤1080p, recortado a la escena (16:9)
+  - Capítulos: c17 · Prioridad: Alta · Estado: **Incorporado**
+  - Buscar: «Anuncio de Robert Downey Jr. (SDCC 2024)» · material oficial o autorizado
+- [x] **Shang-Chi · la señal de los anillos (mitad de créditos)**
+  - Archivo: `shang-chi-escena-creditos.mp4` → `public/assets/shared/videos/clips/` · MP4 H.264 ≤1080p, recortado a la escena (16:9)
+  - Capítulos: c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Shang-Chi · la señal de los anillos (mitad de créditos)» · material oficial o autorizado
+- [x] **Quantumania · el Consejo de Kangs**
+  - Archivo: `quantumania-consejo-de-kangs.mp4` → `public/assets/shared/videos/clips/` · MP4 H.264 ≤1080p, recortado a la escena (16:9)
+  - Capítulos: c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Quantumania · el Consejo de Kangs» · material oficial o autorizado
+- [x] **Brave New World · la advertencia de The Leader**
+  - Archivo: `brave-new-world-advertencia-leader.mp4` → `public/assets/shared/videos/clips/` · MP4 H.264 ≤1080p, recortado a la escena (16:9)
+  - Capítulos: c12 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Brave New World · la advertencia de The Leader» · material oficial o autorizado
+- [x] **Wakanda Forever · el hijo de T'Challa**
+  - Archivo: `wakanda-forever-escena-creditos.mp4` → `public/assets/shared/videos/clips/` · MP4 H.264 ≤1080p, recortado a la escena (16:9)
+  - Capítulos: c13 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Wakanda Forever · el hijo de T'Challa» · material oficial o autorizado
+- [x] **Endgame · el baile final**
+  - Archivo: `endgame-baile--escena.mp4` → `public/assets/shared/videos/clips/` · MP4 H.264 ≤1080p, recortado a la escena (16:9)
+  - Capítulos: c18 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Endgame · el baile final» · material oficial o autorizado
+- [x] **Endgame · Steve entrega el escudo a Sam**
+  - Archivo: `endgame-escudo-sam.mp4` → `public/assets/shared/videos/clips/` · MP4 H.264 ≤1080p, recortado a la escena (16:9)
+  - Capítulos: c18 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Endgame · Steve entrega el escudo a Sam» · material oficial o autorizado
+- [ ] **Steve Rogers Will Return | Avengers: Doomsday**
+  - Archivo: `steve-rogers-will-return--avance.mp4` → `public/assets/shared/videos/trailers/` · MP4 H.264 ≤1080p (solo para presentar sin conexión) (16:9)
+  - Capítulos: c18, c20 · Prioridad: Alta · Estado: **Sin archivo · reproductor oficial de YouTube**
+  - Buscar: Canal oficial Marvel Entertainment · YouTube `UiMg566PREA` (verificado)
+- [ ] **Avengers: Doomsday | Final Trailer**
+  - Archivo: `avengers-doomsday-final-trailer.mp4` → `public/assets/shared/videos/trailers/` · MP4 H.264 ≤1080p (solo para presentar sin conexión) (16:9)
+  - Capítulos: c20 · Prioridad: Alta · Estado: **Sin archivo · reproductor oficial de YouTube**
+  - Buscar: Canal oficial Marvel Entertainment · YouTube `hGaXQ8L_Z28` (verificado)
+- [ ] **Avengers Endgame: Encore | Official Trailer**
+  - Archivo: `avengers-endgame-encore-trailer.mp4` → `public/assets/shared/videos/trailers/` · MP4 H.264 ≤1080p (solo para presentar sin conexión) (16:9)
+  - Capítulos: c18 · Prioridad: Alta · Estado: **Sin archivo · reproductor oficial de YouTube**
+  - Buscar: Canal oficial Marvel Entertainment · YouTube `L2NAh3CIdig` (verificado)
+
+## LOTE 08 — Música (10)
+
+Diez atmósferas. Solo música con licencia libre o adquirida: nunca bandas sonoras de las películas.
+
+- [x] **Atmósfera heroica**
+  - Archivo: `heroica.mp3` → `public/assets/shared/music/` · MP3 192–256 kbps, licencia libre o adquirida
+  - Capítulos: intro, menu, c01, c02, c11, c12, c15 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «heroica cinematic orchestral loop royalty free»
+- [x] **Atmósfera épica**
+  - Archivo: `epica.mp3` → `public/assets/shared/music/` · MP3 192–256 kbps, licencia libre o adquirida
+  - Capítulos: c05, c06, c09, c13, c20 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «épica cinematic orchestral loop royalty free»
+- [x] **Atmósfera emocional · pérdida**
+  - Archivo: `emocional-perdida.mp3` → `public/assets/shared/music/` · MP3 192–256 kbps, licencia libre o adquirida
+  - Capítulos: c04, c05, c06 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «emocional · pérdida cinematic piano strings royalty free»
+- [x] **Atmósfera emocional · nostalgia (años 40)**
+  - Archivo: `emocional-nostalgia.mp3` → `public/assets/shared/music/` · MP3 192–256 kbps, licencia libre o adquirida
+  - Capítulos: c06, c18, c20 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «emocional · nostalgia (años 40) cinematic orchestral loop royalty free»
+- [x] **Atmósfera misteriosa**
+  - Archivo: `misteriosa.mp3` → `public/assets/shared/music/` · MP3 192–256 kbps, licencia libre o adquirida
+  - Capítulos: c07, c17 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «misteriosa cinematic orchestral loop royalty free»
+- [x] **Atmósfera temporal (TVA, retro, relojes)**
+  - Archivo: `temporal.mp3` → `public/assets/shared/music/` · MP3 192–256 kbps, licencia libre o adquirida
+  - Capítulos: c06, c08, c10, c11 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «temporal (TVA, retro, relojes) cinematic orchestral loop royalty free»
+- [x] **Atmósfera cósmica**
+  - Archivo: `cosmica.mp3` → `public/assets/shared/music/` · MP3 192–256 kbps, licencia libre o adquirida
+  - Capítulos: c03, c05, c19 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «cósmica cinematic orchestral loop royalty free»
+- [x] **Atmósfera amenazante**
+  - Archivo: `amenazante.mp3` → `public/assets/shared/music/` · MP3 192–256 kbps, licencia libre o adquirida
+  - Capítulos: c04, c14, c16, c18, c19, c20 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «amenazante cinematic orchestral loop royalty free»
+- [x] **Atmósfera imperial**
+  - Archivo: `imperial.mp3` → `public/assets/shared/music/` · MP3 192–256 kbps, licencia libre o adquirida
+  - Capítulos: c17, c19 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «imperial cinematic orchestral loop royalty free»
+- [x] **Atmósfera retrofuturista**
+  - Archivo: `retrofuturista.mp3` → `public/assets/shared/music/` · MP3 192–256 kbps, licencia libre o adquirida
+  - Capítulos: c16, c19 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «retrofuturista cinematic orchestral loop royalty free»
+
+## LOTE 09 — Efectos de sonido (6)
+
+Los seis efectos esenciales (los otros 11 del catálogo y los globales pueden quedarse sintetizados).
+
+- [x] **Sello sonoro de Doctor Doom**
+  - Archivo: `doom.mp3` → `public/assets/shared/sfx/` · MP3 o OGG corto, normalizado
+  - Capítulos: c16, c17, c18, c19, c20 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Sello sonoro de Doctor Doom sound effect» (licencia CC0 / CC-BY)
+- [x] **Llamada a la puerta**
+  - Archivo: `llamada-puerta.mp3` → `public/assets/shared/sfx/` · MP3 o OGG corto, normalizado
+  - Capítulos: c18 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Llamada a la puerta sound effect» (licencia CC0 / CC-BY)
+- [x] **Garras de Wolverine**
+  - Archivo: `garras.mp3` → `public/assets/shared/sfx/` · MP3 o OGG corto, normalizado
+  - Capítulos: c11 · Prioridad: Media · Estado: **Incorporado**
+  - Buscar: «Garras de Wolverine sound effect» (licencia CC0 / CC-BY)
+- [x] **Tictac de reloj de época**
+  - Archivo: `reloj.mp3` → `public/assets/shared/sfx/` · MP3 o OGG corto, normalizado
+  - Capítulos: c18 · Prioridad: Baja · Estado: **Incorporado**
+  - Buscar: «Tictac de reloj de época sound effect» (licencia CC0 / CC-BY)
+- [x] **Tocadiscos**
+  - Archivo: `tocadiscos.mp3` → `public/assets/shared/sfx/` · MP3 o OGG corto, normalizado
+  - Capítulos: c18 · Prioridad: Baja · Estado: **Incorporado**
+  - Buscar: «Tocadiscos sound effect» (licencia CC0 / CC-BY)
+- [x] **Latido**
+  - Archivo: `latido.mp3` → `public/assets/shared/sfx/` · MP3 o OGG corto, normalizado
+  - Capítulos: c16 · Prioridad: Baja · Estado: **Incorporado**
+  - Buscar: «Latido sound effect» (licencia CC0 / CC-BY)
